@@ -2,6 +2,8 @@ _Hier ga ik hetzelfde doen net als wat we in de deeltaak break the web hebben ge
 
 _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en daan hebben uitgevoerd_
 
+`test 1 en 3 nog maken`
+
 
 ## 1 performance test / internet snelheid
 
