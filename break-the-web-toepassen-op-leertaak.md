@@ -80,5 +80,46 @@ als je een item toevoegd aan de lijst krijg je een glowing effect bij de link in
 
 **oplossing**
 
-opzich is hier niks anders voor nodig. 
+op zich is hier niks anders voor nodig. Mogelijk nog text onder de bookmark icoon zetten om te laten zien waar het na toe gaat zal een goeie oplossing zijn
+
+**2. sidebar klapt niet uit**
+
+De sidebar heeft een client side functie waarmee je hem open en dicht kan klappen. dat werkt zonder Javascript niet.
+
+**oplossing**
+
+je kan wel nog op die icoontje klikken die je vervolgens naar een andere pagina sturen. misschien kan ik net als de bookmark button een klein stukje text eronder zetten waardoor de gebruiker weet waar je naartoe kan gaan.
+
+**3. info menu in detailpagina werkt niet**
+
+voor mobiel heb ik de article block een soort van uitklap menu gemaakt omdat hij samen met het plaatje van het item niet op 1 scherm past.
+
+Zonder javascript gaat hij niet meer maar boven en naar onder
+
+**oplossing**
+
+Om dit te fixen kan ik ervoor zorgen dat als javascript uit staat de position van de article te veranderen zodat ik naar beneden kan scrollen en de informatie toch nog kan zien. Maar sinds de info button alleen voor mobile is betwijfel ik of dat nodig is sinds je javascript niet uit kan zetten op mobiel.
+
+**4. darkmode button**
+
+Het laatste wat mij opviel is dat de dark theme knop het niet meer doet.
+
+**Oplossing**
+
+Hier hoef ik niet echt wat voor te doen sinds darkmode optional is. Die button is niet iets van een checkbox. Als dat zo was kan ik met bepaalde css selectors dat recht zetten
+
+
 ## 7 content/adblocker
+
+voor deze test gebruik ik youtube omdat mijn website geen advertenties heeft. De extensie die ik gebruik is Ublock origin
+
+#### ressultaat
+
+**adblocker uit**
+![Schermafbeelding 2024-04-23 205346](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/efbc4973-48cd-464c-96a9-e40279d14c2f)
+
+**adblocker aan**
+![Schermafbeelding 2024-04-23 205709](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/d11965d6-b1cf-421e-be46-4ce8c9c16adc)
+
+
+Wat mij opvalt als adblocker aan staat is dus dat alle ads weggaan en dat normale videos of andere elementen die plek overnemen zodat er geen onnodige empty space tusse 2 elementen zitten. Dit zorgt er ook voor dat de website netjes blijft
