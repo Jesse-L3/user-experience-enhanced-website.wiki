@@ -68,6 +68,17 @@ De website kan ik zeker goed besturen zonder muis en trackpad. voor dit heb ik d
 
 ## 6 Javascript disabled
 
+Hier kijk ik wat er gebeurt wanneer javascript uitstaat. Ik ga hierbij waarnemen wat nog wel en wat niet meer doet.
 
+### resultaat.
 
+met de javascript dingen die ik heb gemaakt zijn dit de volgende dingen die niet meer werken. Ook vertel ik hierbij of daarvoor een oplossing is of niet.
+
+**1. bookmark notifaction werkt niet** 
+
+als je een item toevoegd aan de lijst krijg je een glowing effect bij de link in de navbar die je naar de leeslijst brengt, zonder javascript word alleen de bookmark icoontje gevuld met de kleur van zijn stroke.
+
+**oplossing**
+
+opzich is hier niks anders voor nodig. 
 ## 7 content/adblocker
