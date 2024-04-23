@@ -24,13 +24,23 @@ HEt resutaat is dat in de index alles netje op hun plek blijft wanneer de afbeel
 
 
 ## 4 kleur en kleuren blindheid
-Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn webpage.(is alles nog leesbaar is alles nog overzichtelijk. en doet alles het nog zonder kleur)
+Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn webpage sinds alle kleuren werken op custom properties.(is alles nog leesbaar is alles nog overzichtelijk. en doet alles het nog zonder kleur). Niet elke browser support namelijk custom properties.
 
 ### resultaat
-
+Over het algemeen is de hele webpagina prima te volgen. alles staat netjes op zijn plek, en alles is ook leesbaar
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/f6cfa42c-7f67-40f9-a775-13485ed373d1">
 
+#### probleem
 
+De info artcile en de navbar hebben geen achtergrond meer en overlappen bepaalde dingen waardoor het niet leesbaar word
+
+<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/c30e6271-5436-4a59-b551-8c1a086a2fc6">
+
+**oplossing**
+
+geef dat element een inline styling met de kleur die je nodig hebt `<article class="item-info" style="background-color: white;">`
+
+Of gebruik de hex code van die color die je nodig hebt bij het element in de css
 
 ## 5 muis & trackpad
 
