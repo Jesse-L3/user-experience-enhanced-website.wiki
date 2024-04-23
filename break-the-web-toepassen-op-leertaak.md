@@ -30,7 +30,7 @@ Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn web
 Over het algemeen is de hele webpagina prima te volgen. alles staat netjes op zijn plek, en alles is ook leesbaar
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/f6cfa42c-7f67-40f9-a775-13485ed373d1">
 
-#### probleem
+**probleem**
 
 De info artcile en de navbar hebben geen achtergrond meer en overlappen bepaalde dingen waardoor het niet leesbaar word
 
@@ -42,9 +42,29 @@ geef dat element een inline styling met de kleur die je nodig hebt `<article cla
 
 Of gebruik de hex code van die color die je nodig hebt bij het element in de css
 
+## kleurenblind
+
+Nu ik alle kleuren weer terug heb gezet ben ik gaan kijken hoe de pagina eruit ziet als je kleurenblind bent. Daarvoor maak ik gebruik van de extensie [ColorBlindly](https://chromewebstore.google.com/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg). Colorblindly heeft ongeveer 8 verschillende kleurenblindheid filters.
+
+### resultaat
+
+Hier zie je 1 van de kleuren filters die ze hebben. Protanopia is dat mensen de kleur rood niet zien. Hier heb ik ook een screenshot van gemaakt omdat rood de enige vellen kleur is die mijn website heeft dus ik was dar vooral benieuwd naar hoe dat eruit ziet voor iemand die geen rood ziet.
+
+Hier is hoe dat eruit ziet. over het algemeen is alles nog leesbaar en makkelijk te volgen. dit geld ook voor de andere kleurenblindheid filters.
+![Schermafbeelding 2024-04-23 121532](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/3affc115-61ad-468d-b6a9-1db5a496ec8a)
+
+### conclusie 
+
+als het gaat om kleuren is de webpagina heel toegankelijk op 2 kleine dingetjes hier en daar.
+
 ## 5 muis & trackpad
 
+Voor deze test mag ik dus geen muis of trackpad gebruiken (trackpad is wat een laptop meestal heeft onder zijn toetsenbord)
+Om te kijken hoe goed ik de website kan bedienen zonder deze 2 dingen heb ik de tap knop nodig om door mijn website heen te gaan.
 
+### resultaat
+
+De website kan ik zeker goed besturen zonder muis en trackpad. voor dit heb ik de tab knop gebruikt om langs alles heen te gaan en enter om iets te selecteren. Het enige nadeel is dat als je 1 keer te ver klikt dat je heel veel moet tabben om weer naar de plek te komen waar je wilt zijn.
 
 ## 6 Javascript disabled
 
