@@ -11,7 +11,7 @@ _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
 
 
-**2de test met mijn verbeteringen**
+**2de test met mijn verbeteringen**<br>
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/298955bf-61e5-4631-88a6-4c2a10521d5f">
 
 ### mijn verbeteringen
