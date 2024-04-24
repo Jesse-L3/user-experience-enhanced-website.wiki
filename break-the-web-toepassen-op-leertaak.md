@@ -33,9 +33,9 @@ haal de width en height van de api voor minder dat gebruik. Hier is een voorbeel
 
 ```html
 <picture>
-          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>.avif" type="image/avif">
-          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>.webp" type="image/webp">
-          <img src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %> Image" height="300" width="200">
+         <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>?&format=avif" type="image/avif">
+         <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>?&format=webp" type="image/webp">
+         <img src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>" alt="<%= book.title %> Image" height="<%= book.afbeelding.height %>" width="<%= book.afbeelding.width %>">
 </picture>
 ```
 
