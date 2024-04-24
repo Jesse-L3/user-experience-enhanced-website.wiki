@@ -1,0 +1,1 @@
+Hier ga ik documenteren hoe ik het probleem van directus, verschillende sizes voor images zou kunnen oplossen zodat ik geen layout shifts krijg
