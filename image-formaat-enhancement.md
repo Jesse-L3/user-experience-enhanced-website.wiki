@@ -22,6 +22,10 @@ dit is de test nadat ik alle items een afiv formaat heb kunnen geven<br>
 
 Wat hier gebeurt is dat als de browser een bepaald formaat ondersteund zorgt directus ervoor dat de img verander naar het formaat die je op je website wilt hebben. support hij dat dus niet. Dan gaat hij terug naar zijn orginele formaat.
 
+Hier heb ik gevonden hoe je dat doet als je met directus werkt
+source:
+https://learndirectus.com/image-optimization-in-directus/
+
 ```ejs
  <picture>
           <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>?&format=avif" type="image/avif">
