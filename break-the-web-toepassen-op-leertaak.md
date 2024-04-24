@@ -27,15 +27,15 @@ haal de width en height van de api voor minder dat gebruik. Hier is een voorbeel
 
 2. Serve images in next-gen formats: Hier mee willen ze duidelijker maken om gebruik te maken van moderne img formaten omdat die meer geoptimaliseert zijn 
 
-**oplossing**
+**mijn oplossing**
 
-zet de img om een picture element daarbij voeg je 2 source elementen die de afbeelding over zetten naar webp of afiv als de browser dat support
+
 
 ```html
 <picture>
-<source srcset="foto.avif" type="image/avif">
-<source srcset="foto.webp" type="image/webp">
-<img src="foto.jpg" alt="" width="512" height="256">
+          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>.avif" type="image/avif">
+          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>.webp" type="image/webp">
+          <img src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %> Image" height="300" width="200">
 </picture>
 ```
 
