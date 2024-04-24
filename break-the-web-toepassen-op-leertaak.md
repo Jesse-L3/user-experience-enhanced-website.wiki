@@ -8,26 +8,27 @@ _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en
 ## 1 performance test / internet snelheid
 
 **Mobile**<br>
-Bij de mobile test is de score veel lager omdat de lcp niet goed presteerd en vrij groot is. hieronder vind je ook hoe je dat kan oplossen<br>
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
 
-**Algemene problemen**<br>
-<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/469186c4-ca62-46b8-a35f-606dc19a1e01">
+<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/298955bf-61e5-4631-88a6-4c2a10521d5f">
 
-### oplossingen
+### mijn verbeteringen
 
-1. properly size images: betekent dat de afbeeldingen op je website groter zijn dan noodzakelijk, wat zorgt voor extra laadtijd en hoger dataverbruik voor de gebruiker
+1 properly size images: betekent dat de afbeeldingen op je website groter zijn dan noodzakelijk, wat zorgt voor extra laadtijd en hoger dataverbruik voor de gebruiker
 
 **oplossing**
+in de server.js bij het fetchen van de items heb ik er ook bij gezet dat hij de value van de image id + height en width ophaald
 
-haal de width en height van de api voor minder dat gebruik. Hier is een voorbeeld hoe krijn dat binnen een image element heeft gedaan `width="<%= pizza.image.width %>" height="<%= pizza.image.height %>`
-
-2. Serve images in next-gen formats: Hier mee willen ze duidelijker maken om gebruik te maken van moderne img formaten omdat die meer geoptimaliseert zijn 
-
-**mijn oplossing**
+vervolgens haal ik de width en height data van de afbeelding op door de height en width atribuut in de img element dit te stoppen `height="<%= book.afbeelding.height %>" width="<%= book.afbeelding.width %>`
 
 
+2 Serve images in next-gen formats: Hier mee willen ze duidelijker maken om gebruik te maken van moderne img formaten omdat die meer geoptimaliseert zijn 
 
+**mijn verwerking**
+
+de img is nu omring in een picture element. daarin zit ook 2 source elementen. Die zeggen eigelijk als de browser dit formaat support, gebruik dan deze.
+
+Als beide image formaten niet worden support dan word het orginele formaat gebruikt. Bij de meeste afbeeldingen zijn dat png's en jpg's
 ```html
 <picture>
          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>?&format=avif" type="image/avif">
@@ -36,34 +37,6 @@ haal de width en height van de api voor minder dat gebruik. Hier is een voorbeel
 </picture>
 ```
 
-3. Largest Contentful paint element: Lcp for shot. lcp is het grootste element wat ingeladen word in een website. de grootste image heeft een totale render tijd van 4,150 ms
-
-**oplossing**
-
-Om dit recht te zetten kan je eigelijk hetzelfde doen als de 2 oplossingen daarboven. Zorg ervoor dat de size uit de api komt en geef het een moderne formaat
-
-4. enable text compression: dit betekent dat de tekst op je website niet wordt gecomprimeerd tijdens het verzenden over het netwerk, wat kan leiden tot langere laadtijden en hoger dataverbruik voor gebruikers
-
-**oplossing**
-
-Om dit te fixen kun je Bijvoorbeeld een tol gebruiken dat gzip heet. Gzip is een compressie methode die  de text bestanden van html css en javascript comprimeren.
-
-voor node kan je het met deze command instaleren: `npm install compression`
-
-zet dit ergens boven in je server.js zodat Gzip werkend word<br>
-`const compression = require('compression');`
-
-`app.use(compression());`
-
-5. Eliminate render-blocking resources
-
-Bepaalde 1st en 3rd party rescource blokeren de first paint van de website waardoor de pagina slomer laad.
-
-**oplossing**
-
-Zorg ervoor dat javascript, css en inline code ge deferd word zodat de belangrijkste code als eerst geladen word.
-
-boxicons is iets wat ik gelinked heb aan mijn project om icons in te laden dat is de grootste oorkzaak waarom de page iets slomer is. 
 
 ## 2 afbeeldingen
 
@@ -71,7 +44,9 @@ Mijn 2de test is kijken wat er gebeurt als ik de afbeeldingen uitzet op mijn bro
 
 ### resultaat
 
-HEt resutaat is dat in de index alles netje op hun plek blijft wanneer de afbeeldingen uit staan. Dat komt omdat ik de img atribuut een vaste width en height heb gegeven die ervoor zorgen dat de plek waar de images komen gereserveerd zijn voor de afbeeldingen. Dat merk je ook wanneer ze gerenderd worden op de pagina
+Het resutaat is dat in de index alles netje op hun plek blijft wanneer de afbeeldingen uit staan. Dat komt omdat ik de img atribuut een vaste width en height heb gegeven die ervoor zorgen dat de plek waar de images komen gereserveerd zijn voor de afbeeldingen. Dat merk je ook wanneer ze gerenderd worden op de pagina
+
+`height="<%= book.afbeelding.height %>" width="<%= book.afbeelding.width %>`
 
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/aade52ee-d8db-46b3-bdba-29bb759705f9">
 
