@@ -31,11 +31,13 @@ haal de width en height van de api voor minder dat gebruik. Hier is een voorbeel
 
 zet de img om een picture element daarbij voeg je 2 source elementen die de afbeelding over zetten naar webp of afiv als de browser dat support
 
+```html
 <picture>
 <source srcset="foto.avif" type="image/avif">
 <source srcset="foto.webp" type="image/webp">
 <img src="foto.jpg" alt="" width="512" height="256">
 </picture>
+```
 
 3. Largest Contentful paint element: Lcp for shot. lcp is het grootste element wat ingeladen word in een website. de grootste image heeft een totale render tijd van 4,150 ms
 
