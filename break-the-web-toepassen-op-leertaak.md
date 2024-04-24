@@ -2,7 +2,7 @@ _Hier ga ik hetzelfde doen net als wat we in de deeltaak break the web hebben ge
 
 _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en daan hebben uitgevoerd_
 
-`test 1 en 3 nog maken`
+
 
 
 ## 1 performance test / internet snelheid
@@ -64,6 +64,29 @@ Het resutaat is dat in de index alles netje op hun plek blijft wanneer de afbeel
 ## 3 custom font & icons
 
 voor deze test test ik wat er gebeurt wanneer er geen icons zijn en hoe het eruit ziet zonder custom font
+
+### icons
+Bij het weghalen van de icons lijkt het alsof er helemaal niks instaat 
+
+<img height="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/3176e707-57f1-4af4-9eb6-05b7d2f8ce58">
+
+### Wat ik ervan heb gemaakt
+
+als de knop is ingeklapt dan zie je dus alleen het icoontje en niet de text met de naam van de pagina. Daarom is het handig om hem een pseudo element te geven en daarin text te stoppen zodat je altijd weet waar je naar toe gaat als je op 1 van de nav links klikt
+
+```css
+i.bx.bxs-group.icon::after {
+    content: "leeslijst";
+    font: examplefont;
+}
+```
+
+### font
+
+Zonder custom font is de website prima te volgen. Hier is een klein stukje hoe dat eruit ziet.
+
+![Schermafbeelding 2024-04-24 172201](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/d8820aba-592c-4833-8d9e-f57ab1f554ff)
+
 
 ## 4 kleur en kleuren blindheid
 Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn webpage sinds alle kleuren werken op custom properties.(is alles nog leesbaar is alles nog overzichtelijk. en doet alles het nog zonder kleur). Niet elke browser support namelijk custom properties.
