@@ -23,7 +23,7 @@ HEt resutaat is dat in de index alles netje op hun plek blijft wanneer de afbeel
 
 ## 3 custom font & icons
 
-
+voor deze test test ik wat er gebeurt wanneer er geen icons zijn en hoe het eruit ziet zonder custom font
 
 ## 4 kleur en kleuren blindheid
 Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn webpage sinds alle kleuren werken op custom properties.(is alles nog leesbaar is alles nog overzichtelijk. en doet alles het nog zonder kleur). Niet elke browser support namelijk custom properties.
