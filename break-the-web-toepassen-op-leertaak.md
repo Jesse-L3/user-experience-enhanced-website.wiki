@@ -7,6 +7,54 @@ _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en
 
 ## 1 performance test / internet snelheid
 
+**Desktop**<br>
+<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd5fecd3-b247-4c50-875c-106e0b778b53">
+
+**Mobile**<br>
+<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
+
+**Algemene problemen**<br>
+<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/469186c4-ca62-46b8-a35f-606dc19a1e01">
+
+### oplossingen
+
+1. properly size images: betekent dat de afbeeldingen op je website groter zijn dan noodzakelijk, wat zorgt voor extra laadtijd en hoger dataverbruik voor de gebruiker
+
+**oplossing**
+
+haal de width en height van de api voor minder dat gebruik. Hier is een voorbeeld hoe krijn dat binnen een image element heeft gedaan `width="<%= pizza.image.width %>" height="<%= pizza.image.height %>`
+
+2. Serve images in next-gen formats: Hier mee willen ze duidelijker maken om gebruik te maken van moderne img formaten omdat die meer geoptimaliseert zijn 
+
+**oplossing**
+
+zet de img om een picture element daarbij voeg je 2 source elementen die de afbeelding over zetten naar webp of afiv als de browser dat support
+
+<picture>
+<source srcset="foto.avif" type="image/avif">
+<source srcset="foto.webp" type="image/webp">
+<img src="foto.jpg" alt="" width="512" height="256">
+</picture>
+
+3. Largest Contentful paint element: Lcp for shot. lcp is het grootste element wat ingeladen word in een website. de grootste image heeft een totale render tijd van 4,150 ms
+
+**oplossing**
+
+Om dit recht te zetten kan je eigelijk hetzelfde doen als de 2 oplossingen daarboven. Zorg ervoor dat de size uit de api komt en geef het een moderne formaat
+
+4. enable text compression: dit betekent dat de tekst op je website niet wordt gecomprimeerd tijdens het verzenden over het netwerk, wat kan leiden tot langere laadtijden en hoger dataverbruik voor gebruikers
+
+**oplossing**
+
+Om dit te fixen kun je Bijvoorbeeld een tol gebruiken dat gzip heet. Gzip is een compressie methode die  de text bestanden van html css en javascript comprimeren.
+
+voor node kan je het met deze command instaleren: `npm install compression`
+
+zet dit ergens boven in je server.js zodat Gzip werkend word<br>
+`const compression = require('compression');`
+
+`app.use(compression());`
+
 
 
 ## 2 afbeeldingen
