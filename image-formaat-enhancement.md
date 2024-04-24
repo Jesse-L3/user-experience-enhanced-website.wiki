@@ -14,15 +14,16 @@ Hier is alvast het resultaat voor dat ik de nieuwe image formaten in mijn projec
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
 
 dit is de test nadat ik alle items een afiv formaat heb kunnen geven<br>
-![Schermafbeelding 2024-04-24 120828](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/aa328aad-a4f7-4ab3-8968-376ac8b03e83)
+
+![Schermafbeelding 2024-04-24 135752](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/daf112cd-de75-4500-acea-d0187ceacb6f)
 
 
 ### hoe heb ik dit toegepast
 
 ```ejs
  <picture>
-          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>.avif" type="image/avif">
-          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>.webp" type="image/webp">
-          <img src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding %>" alt="<%= book.title %> Image" height="300" width="200">
+          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>?&format=avif" type="image/avif">
+          <source srcset="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>?&format=webp" type="image/webp" >
+          <img src="https://fdnd-agency.directus.app/assets/<%= book.afbeelding.id %>" alt="<%= book.title %> Image" height="<%= book.afbeelding.height %>" width="<%= book.afbeelding.width %>">
 </picture>
 ```
