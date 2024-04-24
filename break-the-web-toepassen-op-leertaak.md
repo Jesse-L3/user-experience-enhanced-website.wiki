@@ -7,22 +7,30 @@ _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en
 
 ## 1 performance test / internet snelheid
 
-**Mobile**<br>
+**eerste Mobile test**<br>
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
 
+
+**2de test met mijn verbeteringen**
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/298955bf-61e5-4631-88a6-4c2a10521d5f">
 
 ### mijn verbeteringen
 
-1 properly size images: betekent dat de afbeeldingen op je website groter zijn dan noodzakelijk, wat zorgt voor extra laadtijd en hoger dataverbruik voor de gebruiker
+**1 properly size images:** <br>
+betekent dat de afbeeldingen op je website groter zijn dan noodzakelijk, wat zorgt voor extra laadtijd en hoger dataverbruik voor de gebruiker
 
 **oplossing**
 in de server.js bij het fetchen van de items heb ik er ook bij gezet dat hij de value van de image id + height en width ophaald
 
-vervolgens haal ik de width en height data van de afbeelding op door de height en width atribuut in de img element dit te stoppen `height="<%= book.afbeelding.height %>" width="<%= book.afbeelding.width %>`
+vervolgens haal ik de width en height data van de afbeelding op door de height en width atribuut in de img element dit te stoppen 
+
+```html
+height="<%= book.afbeelding.height %>" width="<%= book.afbeelding.width %>
+```
 
 
-2 Serve images in next-gen formats: Hier mee willen ze duidelijker maken om gebruik te maken van moderne img formaten omdat die meer geoptimaliseert zijn 
+**2 Serve images in next-gen formats:**<br>
+Hier mee willen ze duidelijker maken om gebruik te maken van moderne img formaten omdat die meer geoptimaliseert zijn 
 
 **mijn verwerking**
 
