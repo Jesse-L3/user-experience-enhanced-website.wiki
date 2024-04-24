@@ -15,7 +15,7 @@ Hier is alvast het resultaat voor dat ik de nieuwe image formaten in mijn projec
 
 dit is de test nadat ik alle items een afiv formaat heb kunnen geven<br>
 
-![Schermafbeelding 2024-04-24 135752](https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/daf112cd-de75-4500-acea-d0187ceacb6f)
+<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/d999782b-bea1-4723-8c7c-6df135eb1cbe">
 
 
 ### hoe heb ik dit toegepast
