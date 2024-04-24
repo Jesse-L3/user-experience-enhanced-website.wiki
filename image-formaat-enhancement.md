@@ -1,4 +1,4 @@
-Vandaag krijgen wij de opdracht om de afbeeldingen in ons project van formaat te veranderen om de performance te optimaliseren.
+Ik heb De afbeeldingen van formaat verander zodat ze meer geoptimized zijn voor mijn website
 
 hier is een voorbeeld hoe ik dat ga verwerken in mijn code. Wat hier gebeurt is is dat als de browser afiv support hij de afbeelding een afiv formaat geeft> Als hij dat niet support geeft hij de afbelding een webp formaat. als hij dat ook niet support dan gaat hij gewoon terug naar het originele formaat
 
@@ -19,6 +19,8 @@ dit is de test nadat ik alle items een afiv formaat heb kunnen geven<br>
 
 
 ### hoe heb ik dit toegepast
+
+Wat hier gebeurt is dat als de browser een bepaald formaat ondersteund zorgt directus ervoor dat de img verander naar het formaat die je op je website wilt hebben. support hij dat dus niet. Dan gaat hij terug naar zijn orginele formaat.
 
 ```ejs
  <picture>
