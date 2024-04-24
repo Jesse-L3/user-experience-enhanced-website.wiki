@@ -7,9 +7,6 @@ _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en
 
 ## 1 performance test / internet snelheid
 
-**Desktop**<br>
-<img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd5fecd3-b247-4c50-875c-106e0b778b53">
-
 **Mobile**<br>
 Bij de mobile test is de score veel lager omdat de lcp niet goed presteerd en vrij groot is. hieronder vind je ook hoe je dat kan oplossen<br>
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
