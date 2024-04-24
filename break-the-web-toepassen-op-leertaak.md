@@ -11,6 +11,7 @@ _Dezekeer doe ik dat in de leertaak en doe ik ook de andere testfases die tom en
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd5fecd3-b247-4c50-875c-106e0b778b53">
 
 **Mobile**<br>
+Bij de mobile test is de score veel lager omdat de lcp niet goed presteerd en vrij groot is. hieronder vind je ook hoe je dat kan oplossen<br>
 <img width="500px" src="https://github.com/J3SS3HVA/user-experience-enhanced-website/assets/144009667/cd4c74ba-09a8-4811-b1e1-5bdfe34ebf71">
 
 **Algemene problemen**<br>
@@ -55,7 +56,15 @@ zet dit ergens boven in je server.js zodat Gzip werkend word<br>
 
 `app.use(compression());`
 
+5. Eliminate render-blocking resources
 
+Bepaalde 1st en 3rd party rescource blokeren de first paint van de website waardoor de pagina slomer laad.
+
+**oplossing**
+
+Zorg ervoor dat javascript, css en inline code ge deferd word zodat de belangrijkste code als eerst geladen word.
+
+boxicons is iets wat ik gelinked heb aan mijn project om icons in te laden dat is de grootste oorkzaak waarom de page iets slomer is. 
 
 ## 2 afbeeldingen
 
