@@ -107,6 +107,24 @@ geef dat element een inline styling met de kleur die je nodig hebt `<article cla
 
 Of gebruik de hex code van die color die je nodig hebt bij het element in de css
 
+Hier is hoe ik dat heb verwerkt. normaal kijkt hij als hij var support naar de 2de background color in deze property. als hij var niet support pakt hij de standaard hex color.
+```css
+.item-info {
+  background-color: #fff;
+  background-color: var(--sidebar-color);
+  display: grid;
+  grid-template-rows: 1fr 2fr 1fr 1fr;
+  justify-content: center;
+  justify-items: center;
+  position: fixed;
+  inset: 0 0 0 88px;
+  z-index: 2;
+  padding: 2em;
+  transform: translateY(100%);
+  transition: 0.3s;
+}
+```
+
 ## kleurenblind
 
 Nu ik alle kleuren weer terug heb gezet ben ik gaan kijken hoe de pagina eruit ziet als je kleurenblind bent. Daarvoor maak ik gebruik van de extensie [ColorBlindly](https://chromewebstore.google.com/detail/colorblindly/floniaahmccleoclneebhhmnjgdfijgg). Colorblindly heeft ongeveer 8 verschillende kleurenblindheid filters.
