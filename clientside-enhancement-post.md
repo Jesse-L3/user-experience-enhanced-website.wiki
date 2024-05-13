@@ -129,3 +129,27 @@ lijstForm.addEventListener('submit', function(event) {
     event.preventDefault()
 })
 ```
+
+### serverside
+
+bij respond.render hebben we /detail/ veranderd naar detail. hiermee renderd hij de detail.ejs op de correcte manier
+
+```javascript
+app.post('/detail/:id', function(request, response){
+     // Er is nog geen afhandeling van POST, redirect naar GET op /
+  const id = request.params.id;
+  
+
+  // Voeg het bericht toe aan de messages array
+  leeslijst[id] = true;
+  // console.log(leeslijst)
+
+  // Redirect naar de GET route voor de specifieke persoon met het bijgewerkte bericht
+  // '/person/' + id zorgt ervoor dat hij redirect naar waar je de message hebt aangemaakt. 
+  if (request.body.enhanced) {
+    response.render('detail', {added:true});
+  } else {
+  response.redirect(303, '/detail/' + id + '?added=true');
+  }
+});
+```
