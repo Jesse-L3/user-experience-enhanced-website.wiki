@@ -55,7 +55,7 @@ Wat ik heb gemaakt is dat wanneer je een item post ook een client side versie he
 
 // Roep de functie aan zodra de pagina geladen is
 ```
-### serer side
+### server side
 
 Als de de gebruiker javascript aan heeft gebeurt er dit:
 
@@ -79,6 +79,53 @@ app.post('/detail/:id', function(request, response){
   response.redirect(303, '/detail/' + id + '?added=true');
   }
 });
+```
+
+## werkende versie
+
+Heb het voor elkaar gekregen om mijn post functie die items naar de lijst stuurt ook clientside werken te maken
+
+### clientside
+
+vernaderingen:
+
+1. .then is toegevoegd. Als de juiste dingen gefetched zijn dan doet ie met .then het volgende
+2. event.preventdefault zat in een if statement. die is nu daaruit weggehaald.
+3. ook de if statement zelf is weg dus nu kijkt hij niet of de param added=true is, maar wanneer hij gesubmit is
+
+```javascript
+const currentUrl = window.location.href;
+const button = document.querySelector(".add");
+const notification = document.querySelector('.sidebar li:nth-child(2) a');
+const notificationIcon = document.querySelector('.sidebar li:nth-child(2) a i');
+let lijstForm = document.querySelector('.save')
+
+console.log(lijstForm)
+
+lijstForm.addEventListener('submit', function(event) {
+    let savedItem = new FormData(this)
 
 
+    savedItem.append('enhanced', true)
+    console.log(this.action)
+    
+
+    fetch(this.action, {
+        method: this.method,
+        
+        body: new URLSearchParams(savedItem)
+    }).then()
+    // Haal de URL op van de huidige pagina
+
+        // SVG-icoon aanpassen
+        notification.classList.add("notification")
+        notificationIcon.classList.add("notification")
+        const svgIcon = document.querySelector(".bi-bookmark-fill");
+
+        // Verander de fill kleur naar currentColor (wit in dit geval)
+        svgIcon.setAttribute("fill", "currentColor");
+        
+    
+    event.preventDefault()
+})
 ```
