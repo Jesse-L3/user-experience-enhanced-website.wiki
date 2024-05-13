@@ -89,7 +89,7 @@ Zonder custom font is de website prima te volgen. Hier is een klein stukje hoe d
 
 
 ## 4 kleur en kleuren blindheid
-Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn webpage sinds alle kleuren werken op custom properties.(is alles nog leesbaar is alles nog overzichtelijk. en doet alles het nog zonder kleur). Niet elke browser support namelijk custom properties.
+Voor deze test ga ik kijken wat er gebeurt als ik de kleuren disable op mijn webpage sinds alle kleuren werken op custom properties.(Hierbij kijk ik of  alles nog leesbaar en overzichtelijk is. En doet alles het nog zonder kleur). Niet elke browser support namelijk custom properties.
 
 ### resultaat
 Over het algemeen is de hele webpagina prima te volgen. alles staat netjes op zijn plek, en alles is ook leesbaar
