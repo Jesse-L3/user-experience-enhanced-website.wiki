@@ -183,6 +183,57 @@ Zonder javascript gaat hij niet meer maar boven en naar onder
 
 Om dit te fixen kan ik ervoor zorgen dat als javascript uit staat de position van de article te veranderen zodat ik naar beneden kan scrollen en de informatie toch nog kan zien. Maar sinds de info button alleen voor mobile is betwijfel ik of dat nodig is sinds je javascript niet uit kan zetten op mobiel.
 
+**vewerking**
+ik heb in javascript de html element een class genaamd javascript gegeven. hiermee kan ik bij elk element .js in css zetten om alleen stylingen daarin toetevoegen wanneer javascript aanstaat.
+```javascript
+// Selecteer het <html> element
+const htmlElement = document.documentElement;
+
+// Voeg de class "js" toe aan het <html> element
+htmlElement.classList.add("js");
+```
+
+Om het iets duidelijker uit teleggen heb ik het volgende in mijn css gedaan. Als javascript aanstaat krijgt de button display block. Als javascript uitstaat gaat de .js class weg en pakt hij de display value die in de .info-button staat. Hetzelfde heb ik ook bij bijvoorbeeld .item-info gedaan.
+
+```css
+.info-button {
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  border: none;
+  height: 40px;
+  width: 40px;
+  /* position: absolute; */
+  margin: auto 0;
+  z-index: 3;
+  grid-row-start: 5;
+  display: none;
+}
+
+.js .info-button{
+  display: block;
+}
+
+.item-info {
+  background-color: #fff;
+  background-color: var(--sidebar-color);
+  display: grid;
+  grid-template-rows: 1fr 2fr 1fr 1fr;
+  justify-content: center;
+  justify-items: center;
+  position: absolute;
+  inset: 0 0 0 88px;
+  z-index: 2;
+  padding: 2em;
+  transform: translateY(100%);
+  transition: 0.3s;
+}
+
+.js .item-info {
+  position: fixed;
+}
+```
+
 **4. darkmode button**
 
 Het laatste wat mij opviel is dat de dark theme knop het niet meer doet.
