@@ -153,3 +153,40 @@ app.post('/detail/:id', function(request, response){
   }
 });
 ```
+## werkend naar directus
+
+op dinsdag 14 mei hebben we nog een kleine change gedaan zodat hij post naar de directus api en niet de array die lokaal in de code stond.
+
+dit zijn de nieuwe changes die zijn toegevoegd in de app.post:
+
+1. fetched de apilink + oba_bookmark
+2. in de fetch wil ik duidelijk maken dat ik iets wil posten `method: 'POST'`
+3. Daarna word met stringify zet de objecten over in een JSON sting die het object item bevat met de waarde   item: request.params.id,
+4.  `headers: {`
+        `'Content-Type': 'application/json; charset=UTF-8',`
+      `},` geeft aan dat de content van de body json is.
+5. wanner dat allemaal goed verloopt zorgt `.then` dat alles word uitgevoerd.
+```javascript
+app.post('/detail/:id', function(request, response){
+
+  const id = request.params.id;
+
+  fetch(`${apiUrl}/oba_bookmarks/` , {
+      method: 'POST',
+      body: JSON.stringify({
+        item: request.params.id,
+      }),
+      headers: {
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+    }).then((postResponse) => {
+      // Redirect naar de persoon pagina
+      if (request.body.enhanced) {
+          response.render('detail', {added:true});
+        } else {
+        response.redirect(303, '/detail/' + id + '?added=true')
+    }
+  })
+});
+
+```
